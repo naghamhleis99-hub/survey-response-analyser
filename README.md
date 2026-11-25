@@ -1,2 +1,2 @@
-# lab-supply-tracker
+# survey respinse analyser
 group project antonella nagham farah
