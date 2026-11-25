@@ -1,2 +1,2 @@
-# survey respinse analyser
+# survey response analyser
 group project antonella nagham farah
